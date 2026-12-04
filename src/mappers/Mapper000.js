@@ -1,6 +1,6 @@
 'use strict';
 
-import {Mapper} from '../ Mapper';
+import {Mapper} from '../Mapper';
 
 /**
  * Mapper class.

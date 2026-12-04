@@ -5,10 +5,10 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "webpack --mode development",
-    "watch": "webpack --mode development --watch",
-    "prod": "webpack --mode production",
-    "start:dev": "webpack-dev-server --mode development --hot --open"
+    "dev": "NODE_OPTIONS=--openssl-legacy-provider webpack --mode development",
+    "watch": "NODE_OPTIONS=--openssl-legacy-provider webpack --mode development --watch",
+    "prod": "NODE_OPTIONS=--openssl-legacy-provider webpack --mode production",
+    "start:dev": "NODE_OPTIONS=--openssl-legacy-provider webpack-dev-server --mode development --hot --open"
   },
   "author": "Juan Ángel Espigares Marín",
   "license": "MIT",
